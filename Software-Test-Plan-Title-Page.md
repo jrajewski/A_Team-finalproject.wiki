@@ -1,10 +1,8 @@
 
-#  A-Team
+<h1 align="center"> A-Team <br />
 
-## Freecoll
+<h1 align="center"> Freecoll <br />
+Software Quality Assurance Plan <br />
 
-# Software Quality Assurance Plan
-
-### Version: 1 
-
-### Date: 5/2/2017
+<h2 align="center">Version: 1 <br />
+Date: 5/2/2017 <br />
