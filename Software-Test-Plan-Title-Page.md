@@ -1,7 +1,7 @@
 
 #  A-Team
 
-## Frecoll
+## Freecoll
 
 # Software Quality Assurance Plan
 
