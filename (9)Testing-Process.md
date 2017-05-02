@@ -1,0 +1,23 @@
+<h1 b> 7.TESTING PROCESS </h1 /b>
+
+Insert text
+
+<b> 7.1 Test Deliverables </b>
+
+Insert text
+
+<b> 7.2 Testing Tasks </b>
+
+Insert text
+
+<b> 7.3 Responsibilities </b>
+
+Insert text
+
+<b> 7.4 Resources </b>
+
+Insert text
+
+<b> 7.5 Schedule </b>
+
+Insert text
