@@ -22,7 +22,10 @@ Insert text
 
 | Week  |  Task |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| 1  |  Set up Github repository and branches
+Download FreeCol 
+Built and ran FreeCol
+ |
+| 2  |   |
+| 3  |   |
+| 4  |   |
