@@ -22,10 +22,15 @@ Insert text
 
 | Week  |  Task |
 |---|---|
-| 1  |  Set up Github repository and branches
-Download FreeCol 
-Built and ran FreeCol
- |
-| 2  |   |
+| 1  |  Set up Github repository and branches |
+|  | Download FreeCol  |
+|  | Built and ran FreeCol  |
+| 2  | Played FreeCol to understand how the game works  |
+|   | Set up tentative schedule  |
+|   | Did initial analysis to decide where to focus our testing  |
+|   | Decide what new feature to add  |
 | 3  |   |
+|   |   |
+|   |   |
 | 4  |   |
+|   |   |
