@@ -13,10 +13,12 @@ Insert text
 <b> 8.2 Software </b>
 
 -FreeColl
--Eclipse
--JRE/JDK
--Various tools listed below
 
+-Eclipse
+
+-JRE/JDK
+
+-Various tools listed below
 
 <b> 8.3 Security </b>
 
@@ -25,12 +27,19 @@ Insert text
 <b> 8.4 Tools </b>
 
 -Junit
+
 -CodePro
--Jdeodorant 
+
+-Jdeodorant
+ 
 -findBugs
--UCdetector 
+
+-UCdetector
+ 
 -eCobertura
+
 -Pmd report
+
 -ECL 
 
 <b> 8.5 Risks and Assumptions </b>
