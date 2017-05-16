@@ -29,8 +29,8 @@ Insert text
 |   | Set up tentative schedule  |
 |   | Did initial analysis to decide where to focus our testing  |
 |   | Decide what new feature to add  |
-| 3  |   |
-|   |   |
-|   |   |
-| 4  |   |
-|   |   |
+| 3  |  Choose packages to  be tested  |
+|   | Assign testing responsibilities for the packages  |
+|   | Implement the new feature  |
+| 4  | Testing new feature  |
+|   | Finalized the SQAP  |
