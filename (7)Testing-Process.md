@@ -20,4 +20,9 @@ Insert text
 
 <b> 7.5 Schedule </b>
 
-Insert text
+| Week  |  Task |
+|---|---|
+|   |   |
+|   |   |
+|   |   |
+|   |   |
