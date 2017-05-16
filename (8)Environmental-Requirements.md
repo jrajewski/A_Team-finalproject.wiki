@@ -5,7 +5,9 @@ Insert text
 <b> 8.1 Hardware </b>
 
 -Computer with Windows, Linux, or iOS operating system
+
 -Minimum Screen resolution 1024x768
+
 -Java Virtual Machine version 1.8 or above
 
 <b> 8.2 Software </b>
