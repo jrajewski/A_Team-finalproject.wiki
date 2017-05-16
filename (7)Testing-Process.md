@@ -12,7 +12,14 @@ Insert text
 
 <b> 7.3 Responsibilities </b>
 
-Insert text
+| Name  | Tasks |
+|---|---|
+| Joe  | Software Testing: Server.Generator package  |
+| Brenda  | Software Testing: Client.Control package  |
+| Mike  | Software Testing: Common.i18n package  |
+| Russell   | Software Testing: New feature |
+| All  |  Software Development: New feature |
+|   | Documentation Management: Compiled test documentation into report   |
 
 <b> 7.4 Resources </b>
 
