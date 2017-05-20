@@ -24,7 +24,7 @@ Insert text
 
 <b> 5.6 Regression Testing </b>
 
-Insert text
+We made sure to test with the original test cases after we made any changes. Also we ran our test cases that we generated
 
 <b> 5.7 Acceptance Testing </b>
 
