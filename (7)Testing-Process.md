@@ -15,11 +15,15 @@ Insert text
 | Name  | Tasks |
 |---|---|
 | Joe  | Software Testing: Server.Generator package  |
+|    | Software Improvement: Server.Generator package |
 | Brenda  | Software Testing: Client.Control package  |
+|    |    Software Improvement: Client.Control package   |
 | Mike  | Software Testing: Common.i18n package  |
-| Russell   | Software Testing: New feature |
-| All  |  Software Development: New feature |
-|   | Documentation Management: Compiled test documentation into report   |
+|    |   Software Improvement: Common.i18n package   |
+| Russell   | Software Development: New feature |
+|    |    Documentation Management: Complied test documentation into the wiki     |
+| All  |  Software Testing: New feature  |
+|   | Documentation Management: Added test documentation   |
 
 <b> 7.4 Resources </b>
 
@@ -34,7 +38,7 @@ Insert text
 |  | Built and ran FreeCol  |
 | 2  | Played FreeCol to understand how the game works  |
 |   | Set up tentative schedule  |
-|   | Did initial analysis to decide where to focus our testing  |
+|   | Performed initial analysis to decide where to focus our testing  |
 |   | Decide what new feature to add  |
 | 3  |  Choose packages to  be tested  |
 |   | Assign testing responsibilities for the packages  |
