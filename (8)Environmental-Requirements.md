@@ -26,21 +26,21 @@ Insert text
 
 <b> 8.4 Tools </b>
 
--Junit
+-JUnit
 
--CodePro
+-Google CodePro
 
--Jdeodorant
+-JDeodorant
  
--findBugs
+-FindBugs
 
 -UCdetector
  
 -eCobertura
 
--Pmd report
+-PMD report
 
--ECL 
+-ECL-Emma 
 
 <b> 8.5 Risks and Assumptions </b>
 
