@@ -1,6 +1,6 @@
 <h1 b> 8.ENVIRONMENTAL REQUIREMNETS </h1 /b>
 
-Insert text
+
 
 <b> 8.1 Hardware </b>
 
