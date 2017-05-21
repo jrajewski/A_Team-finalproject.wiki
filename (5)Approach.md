@@ -12,7 +12,7 @@ Insert text
 
 <b> 5.3 Interface Testing </b>
 
--Only done for the new feature to assure that it was done correctly
+Interface testing will only be performed to test the addition of the new feature to FreeCol.
 
 <b> 5.4 Security Testing </b>
 
@@ -24,7 +24,7 @@ N/A
 
 <b> 5.6 Regression Testing </b>
 
-We made sure to test with the original test cases after we made any changes. Also we ran our test cases that we generated
+We will test with the original test cases after making code improvements. We will also run test cases that we generate to test the code.
 
 <b> 5.7 Acceptance Testing </b>
 
