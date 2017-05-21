@@ -12,15 +12,15 @@ Insert text
 
 <b> 5.3 Interface Testing </b>
 
-Insert text
+-Only done for the new feature to assure that it was done correctly
 
 <b> 5.4 Security Testing </b>
 
-Insert text
+N/A
 
 <b> 5.5 Performance Testing </b>
 
-Insert text
+N/A
 
 <b> 5.6 Regression Testing </b>
 
