@@ -4,7 +4,7 @@ Thi Software Quality Assurance Plan (SQAP) is designed to prescribe the scope, a
 
 <b> 1.1 Objectives </b>
 
-Insert text
+The objective of the testing effort of the A-Team is to improve the application under test. In order to improve this application, FreeCol, the A-Team set goals to refine the code in multiple packages of the software, and increase test coverage.
 
 <b> 1.2 Testing Strategy </b>
 
