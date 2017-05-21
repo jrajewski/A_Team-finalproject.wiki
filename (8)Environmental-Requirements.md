@@ -22,7 +22,7 @@ Insert text
 
 <b> 8.3 Security </b>
 
-Insert text
+-We are using GitHub as a way to back up our work to protect from any security threats
 
 <b> 8.4 Tools </b>
 
@@ -44,4 +44,6 @@ Insert text
 
 <b> 8.5 Risks and Assumptions </b>
 
-Insert text
+-Testers must test all the test cases when refactoring or adding new test cases
+
+-Each tester has time constraints for then they should be done testing  
