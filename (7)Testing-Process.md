@@ -8,7 +8,14 @@ Insert text
 
 <b> 7.2 Testing Tasks </b>
 
-Insert text
+-Clone the A-Team-finalproject Github repository to the testing environment.
+
+-Open the A-Team-finalproject Eclipse project in Eclipse.
+
+-In the package explorer, navigate to test/src.
+
+-Select the desired package to test, and “Run as” JUnit.
+
 
 <b> 7.3 Responsibilities </b>
 
