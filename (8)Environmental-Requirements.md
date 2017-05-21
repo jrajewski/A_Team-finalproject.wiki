@@ -46,4 +46,4 @@
 
 -Testers must test all the test cases when refactoring or adding new test cases
 
--Each tester has time constraints for then they should be done testing  
+-Each tester has time constraints for when they should be done testing  
