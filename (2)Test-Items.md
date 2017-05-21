@@ -1,11 +1,10 @@
 <h1 b> 2.TEST ITEMS </h1 /b>
 
-Insert text
-
 <b> 2.1 Program Modules </b>
 
-Insert text
+        FreeCol modules under test will be evaluated based on code warnings, bugs in the code, code metrics, and code 
+        coverage.
 
 <b> 2.2 User Procedures </b>
-
-Insert text
+        
+        N/A
