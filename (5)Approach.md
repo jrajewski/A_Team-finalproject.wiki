@@ -28,8 +28,8 @@ We made sure to test with the original test cases after we made any changes. Als
 
 <b> 5.7 Acceptance Testing </b>
 
-Insert text
+N/A
 
 <b> 5.8 Beta Testing </b>
 
-Insert text
+N/A
