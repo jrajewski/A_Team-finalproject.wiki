@@ -2,11 +2,11 @@
 
 <b> 5.1 Component Testing </b>
 
-N/A
+Individual classes and packages will be tested by JUnit test cases created by the test resources.
 
 <b> 5.2 Integration Testing </b>
 
-Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. 
+We will test the FreeCol app as a whole after modifying the code. The game must be runnable on the user's end, and all testing/code improvements must not inhibit the execution of the program.
 
 <b> 5.3 Interface Testing </b>
 
