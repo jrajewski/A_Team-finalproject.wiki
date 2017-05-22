@@ -4,7 +4,8 @@ Insert text
 
 <b> 7.1 Test Deliverables </b>
 
-Insert text
+Improved Code
+Most updated code reports/metrics
 
 <b> 7.2 Testing Tasks </b>
 
