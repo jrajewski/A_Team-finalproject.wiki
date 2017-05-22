@@ -2,7 +2,7 @@
 
 <b> 5.1 Component Testing </b>
 
-Individual classes and packages will be tested by JUnit test cases created by the test resources.
+Individual classes and packages will be tested by JUnit test cases created by the test resources. These classes and packages will be improved by removing unused (dead) code, removing bugs, eliminating warnings, and revising the code to reduce design violations. Furthermore, these items will be improved by increasing test coverage through JUnit test cases.
 
 <b> 5.2 Integration Testing </b>
 
