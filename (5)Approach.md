@@ -1,10 +1,8 @@
 <h1 b> 5.APPROACH </h1 /b>
 
-Insert text
-
 <b> 5.1 Component Testing </b>
 
-Insert text
+N/A
 
 <b> 5.2 Integration Testing </b>
 
