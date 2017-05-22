@@ -1,7 +1,5 @@
 <h1 b> 7.TESTING PROCESS </h1 /b>
 
-Insert text
-
 <b> 7.1 Test Deliverables </b>
 
 -Improved Code
