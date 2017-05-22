@@ -40,10 +40,12 @@
 
 -PMD report
 
--ECL-Emma 
+-ECLEmma 
 
 <b> 8.5 Risks and Assumptions </b>
 
 -Testers must test all the test cases when refactoring or adding new test cases
 
--Each tester has time constraints for when they should be done testing  
+-Test resource availability- individual, varying restrictions on availability of testers. Individual classes in the assigned package are prioritized if the time constraint affects the final result.
+
+-Build errors- IDE configurations impacting build capabilities where building an executable is not possible.
