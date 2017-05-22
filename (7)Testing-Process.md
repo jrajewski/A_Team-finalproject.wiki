@@ -23,7 +23,7 @@ Insert text
 |---|---|
 | Joe  | Software Testing: Server.Generator package  |
 |    | Software Improvement: Server.Generator package |
-| Brenda  | Software Testing: Client.Control package  |
+| Brinda  | Software Testing: Client.Control package  |
 |    |    Software Improvement: Client.Control package   |
 | Mike  | Software Testing: Common.i18n package  |
 |    |   Software Improvement: Common.i18n package   |
@@ -32,11 +32,7 @@ Insert text
 | All  |  Software Testing: New feature  |
 |   | Documentation Management: Added test documentation   |
 
-<b> 7.4 Resources </b>
-
-Insert text
-
-<b> 7.5 Schedule </b>
+<b> 7.4 Schedule </b>
 
 | Week  |  Task |
 |---|---|
