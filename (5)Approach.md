@@ -8,7 +8,7 @@ Insert text
 
 <b> 5.2 Integration Testing </b>
 
-Insert text
+Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. 
 
 <b> 5.3 Interface Testing </b>
 
